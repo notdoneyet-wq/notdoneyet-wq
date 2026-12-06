@@ -1,4 +1,8 @@
+<div align="center">
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Sagar)](https://git.io/typing-svg)
+
+</div>
 <h3 align="center">Exploring the foundations of intelligent systems | AI & ML • Systems Programming • Open Source</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=notdoneyet-wq&label=Profile%20views&color=0e75b6&style=flat" alt="notdoneyet-wq" /> </p>
